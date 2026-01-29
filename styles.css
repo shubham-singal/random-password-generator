@@ -1,0 +1,100 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url("./images/password-security-best-practices.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* background-color: #1F2937; */
+}
+
+#heading {
+    color: white;
+    font-size: 50px;
+    margin: 35px 55px 10px 55px;
+}
+
+.break {
+    display: block;
+}
+
+.accent {
+    color: #4ADF86;
+}
+
+#introduction {
+    color: rgb(176, 167, 167);
+    margin: 0px 55px;
+    font-size: 20px;
+
+}
+
+.generate-btn {
+    display: block;
+    background-color: #4ADF86;
+    color: white;
+    margin: 55px 55px 10px 55px;
+    font-size: 25px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 6px 15px rgba(74, 223, 134, 0.35);
+    
+}
+
+.generate-btn:hover {
+    cursor: pointer;
+    background-color: #3bdc7a;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(74, 223, 134, 0.5);
+}
+
+.section-divider {
+    border: none;
+    height: 2px;
+    width: 95%;
+    margin: 40px auto;
+    background-color: #334153;
+
+}
+
+.password-container {
+    display: flex;
+    gap: 40px;              /* space between the two buttons */
+    justify-content: left;
+    align-items: center;
+    margin-left: 35px;
+}
+
+.pass-btn {
+  width: 320px;           /* adjust to match your layout */
+  height: 70px;
+  border: none;
+  border-radius: 14px;
+  background: #2a3a4f;    /* dark bluish like your image */
+  color: #4ADF86;
+  font-size: 25px;
+
+  overflow:hidden;
+  line-height: 1.2;
+
+  /* subtle depth */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.2s ease;
+}
+
+.pass-btn:hover {
+  cursor: pointer;
+  box-shadow: 0 14px 32px rgba(0,0,0,0.32);
+  background: #314860;
+}
+
+/* .pass-btn:active {
+  transform: translateY(0px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.22);
+} */
